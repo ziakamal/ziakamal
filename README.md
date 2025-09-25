@@ -44,9 +44,9 @@
   <img src="https://github-readme-stats.vercel.app/api?username=ziakamal&show_icons=true&theme=radical" alt="Zia's GitHub stats" />
 </p>
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=ziakamal&theme=radical&hide_border=true" alt="Zia's Streak Stats" />
-</p>
+<div align="center">
+  <img src="https://streak-stats.demolab.com?user=ziakamal&theme=radical&hide_border=true" alt="Zia's Streak Stats (loading...)" />
+</div>
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ziakamal&layout=compact&theme=radical" alt="Top Languages" />
